@@ -1,0 +1,37 @@
+[
+  {
+    "id": "knowledgeops",
+    "name": "NOVO KnowledgeOPS",
+    "subtitle": "Enterprise Knowledge Intelligence"
+  },
+  {
+    "id": "neovo-flow",
+    "name": "Neovo Flow",
+    "subtitle": "Intelligent Logistics & Optimization"
+  },
+  {
+    "id": "trustcargo",
+    "name": "NOVO TrustCargo",
+    "subtitle": "Digital Trust & Supply Chain Infrastructure"
+  },
+  {
+    "id": "orbit",
+    "name": "NOVO Orbit",
+    "subtitle": "Intelligent Decision Support"
+  },
+  {
+    "id": "nati",
+    "name": "NOVO NATI",
+    "subtitle": "Quantitative Intelligence & Algorithmic Research"
+  },
+  {
+    "id": "lms",
+    "name": "NOVO LMS",
+    "subtitle": "Real-Time Learning Infrastructure"
+  },
+  {
+    "id": "novosho",
+    "name": "NOVOSHO",
+    "subtitle": "Intelligent Commerce & Growth Infrastructure"
+  }
+]

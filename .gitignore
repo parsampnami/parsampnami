@@ -1,0 +1,4 @@
+/.qa/
+/.owner-review/
+__pycache__/
+*.pyc
